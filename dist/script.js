@@ -32,8 +32,9 @@ mobileMenu.querySelectorAll('a').forEach((link) => link.addEventListener('click'
 document.addEventListener('keydown', (event) => {
   if (event.key === 'Escape') setMobileMenu(false);
 });
-window.addEventListener('resize', () => {
-  if (window.innerWidth > 1120) setMobileMenu(false);
+const compactHeader = window.matchMedia('(max-width: 1200px)');
+compactHeader.addEventListener('change', ({ matches }) => {
+  if (!matches) setMobileMenu(false);
 });
 
 const dialog = document.querySelector('#order-dialog');

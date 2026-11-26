@@ -164,8 +164,8 @@ textarea {
 
 }
 
-/* Небольшие ноутбуки: компактная шапка с меню */
-@media (max-width: 1120px) {
+/* Ноутбуки и планшеты: компактная шапка с меню */
+@media (max-width: 1200px) {
   .desktop-nav {
     display: none;
   }

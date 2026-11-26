@@ -129,6 +129,7 @@ a {
 
 .desktop-nav a {
   font-size: 13px;
+  white-space: nowrap;
   color: #c9d1de;
   transition: .2s;
 }
