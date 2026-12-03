@@ -91,15 +91,9 @@ a {
 .brand-mark {
   width: 41px;
   height: 41px;
-  display: grid;
-  place-items: center;
-  border: 2px solid var(--lime);
-  color: var(--lime);
-  border-radius: 12px 4px 12px 4px;
-  font-weight: 800;
-  font-style: italic;
-  font-size: 24px;
-  line-height: 1;
+  display: block;
+  flex: none;
+  object-fit: contain;
 }
 
 .brand-copy {
